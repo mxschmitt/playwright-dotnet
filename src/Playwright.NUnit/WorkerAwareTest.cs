@@ -75,7 +75,7 @@ public class WorkerAwareTest
     [TearDown]
     public async Task WorkerTeardown()
     {
-        if (TestOk())
+        if (false)
         {
             foreach (var kv in _currentWorker.Services)
             {
